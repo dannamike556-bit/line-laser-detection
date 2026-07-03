@@ -1,0 +1,21 @@
+﻿__pycache__/
+*.py[cod]
+
+.venv/
+venv/
+env/
+
+.ipynb_checkpoints/
+
+output_debug_v2/
+output_debug_v3/
+
+# Draft/practice files outside the portfolio project
+compute.py
+main2.py
+pt.py
+pt.ipynb
+test.py
+
+.DS_Store
+Thumbs.db
